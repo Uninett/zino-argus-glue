@@ -8,7 +8,8 @@ repos:
         exclude: &exclude_pattern '^changelog.d/'
     -   id: debug-statements
 -   repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.14.13
+    # keep in sync with pyproject.toml
+    rev: v0.17.6
     hooks:
         # Run the linter
     -   id: ruff-check

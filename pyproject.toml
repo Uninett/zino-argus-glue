@@ -53,7 +53,8 @@ maintenance = [
     "towncrier",
 ]
 dev = [
-    "ruff",
+    # ruff-action in CI reads this exact pin; keep in sync with .pre-commit-config.yaml
+    "ruff==0.17.6",
     "pre-commit",
     {include-group = "maintenance"},
     {include-group = "test"},
